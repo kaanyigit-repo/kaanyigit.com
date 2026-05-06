@@ -1,0 +1,23 @@
+# Kaan Yigit
+
+> Software engineer working on a commodities trading desk. Personal site at kaanyigit.com.
+
+Trading Analyst and Developer at Uniper Global Commodities, based between New York, London, and Düsseldorf. The site is a small portfolio: a home page, a resume, and a reading list.
+
+## Pages
+
+- [Home](https://kaanyigit.com/): Bio, current work, contact, project cards.
+- [Resume](https://kaanyigit.com/resume): Experience, education, projects, publications, skills, leadership, languages.
+- [Reading](https://kaanyigit.com/reading): Newsletters, blogs, and books on energy, markets, agentic coding, systems, ML, and craft.
+
+## Resources
+
+- [Resume PDF](https://kaanyigit.com/resume.pdf)
+- [Tell IF Fake whitepaper](https://kaanyigit.com/tell-if-fake-whitepaper.pdf)
+- [Sitemap](https://kaanyigit.com/sitemap.xml)
+
+## Contact
+
+- Email: hi@kaanyigit.com
+- GitHub: https://github.com/kaanyigit-repo
+- LinkedIn: https://www.linkedin.com/in/kaan-yigit
