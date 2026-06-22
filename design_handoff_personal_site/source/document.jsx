@@ -123,7 +123,7 @@ function DocumentSite({ accent='gold', displayFont='fraunces', theme='light' }) 
             <div className="doc-proj-tag">Senior project, UIUC · 2025 · Python, Cesium, ML</div>
             <p>I led a four-person team building a real-time aircraft tracking system that ingests live ADS-B feeds, runs collision prediction using Closest Point of Approach math, and renders 3D positions in a browser using Cesium.</p>
             <p>The interesting bit was the anomaly detection layer. We built heuristic and ML-based detectors for GPS spoofing and implausible flight patterns: unrealistic vertical rates, abrupt heading changes, position teleporting. The system surfaces color-coded warnings in real time as new positions stream in, which turned out to be very satisfying to watch.</p>
-            <div className="doc-proj-link"><a>github.com/kaanyigit-repo/adsb-prediction →</a></div>
+            <div className="doc-proj-link"><a>github.com/kaan-yigit/adsb-prediction →</a></div>
           </div>
 
           <div className="doc-proj">
@@ -181,7 +181,7 @@ function DocumentSite({ accent='gold', displayFont='fraunces', theme='light' }) 
           </p>
           <ul className="doc-contact-list" style={{marginTop:32}}>
             <li><span className="k">Email</span><span className="v"><a>kaantyigit@gmail.com</a></span></li>
-            <li><span className="k">GitHub</span><span className="v"><a>github.com/kaanyigit-repo</a></span></li>
+            <li><span className="k">GitHub</span><span className="v"><a>github.com/kaan-yigit</a></span></li>
             <li><span className="k">LinkedIn</span><span className="v"><a>linkedin.com/in/kaan-yigit</a></span></li>
             <li><span className="k">Twitter</span><span className="v"><a>@kaantyigit</a></span></li>
           </ul>

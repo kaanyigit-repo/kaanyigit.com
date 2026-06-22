@@ -128,7 +128,7 @@ function DocumentSiteV4({ accent='ember', displayFont='fraunces', theme='light',
                 <div className="doc4-stat"><span className="doc4-stat-k">Year</span><span className="doc4-stat-v">2025</span></div>
                 <div className="doc4-stat"><span className="doc4-stat-k">Stack</span><span className="doc4-stat-v">Cesium</span></div>
               </div>
-              <a className="doc4-card-link">github.com/kaanyigit-repo/adsb-prediction <span className="ar">↗</span></a>
+              <a className="doc4-card-link">github.com/kaan-yigit/adsb-prediction <span className="ar">↗</span></a>
             </article>
 
             <article className="doc4-card c2">
@@ -142,7 +142,7 @@ function DocumentSiteV4({ accent='ember', displayFont='fraunces', theme='light',
                 <div className="doc4-stat"><span className="doc4-stat-k">Tasks</span><span className="doc4-stat-v">3</span></div>
                 <div className="doc4-stat"><span className="doc4-stat-k">Dataset</span><span className="doc4-stat-v">NYU v2</span></div>
               </div>
-              <a className="doc4-card-link">github.com/kaanyigit-repo/beneath-the-surface <span className="ar">↗</span></a>
+              <a className="doc4-card-link">github.com/kaan-yigit/beneath-the-surface <span className="ar">↗</span></a>
             </article>
 
             <article className="doc4-card c3">
@@ -174,7 +174,7 @@ function DocumentSiteV4({ accent='ember', displayFont='fraunces', theme='light',
 
           </div>
           <p style={{marginTop:24,fontSize:14,color:'var(--ink-mute)',fontFamily:'JetBrains Mono, monospace'}}>
-            More small experiments and course projects on <a style={{color:'var(--ink)',borderBottom:'1px solid var(--ink-mute)'}}>github.com/kaanyigit-repo</a>.
+            More small experiments and course projects on <a style={{color:'var(--ink)',borderBottom:'1px solid var(--ink-mute)'}}>github.com/kaan-yigit</a>.
           </p>
         </section>
 
@@ -274,7 +274,7 @@ function DocumentSiteV4({ accent='ember', displayFont='fraunces', theme='light',
             <a className="doc4-hello-cta">Send me a note <span className="ar">→</span></a>
             <ul className="doc4-hello-list">
               <li><span className="k">Email</span><a>kaantyigit@gmail.com</a></li>
-              <li><span className="k">GitHub</span><a>kaanyigit-repo</a></li>
+              <li><span className="k">GitHub</span><a>kaan-yigit</a></li>
               <li><span className="k">LinkedIn</span><a>in/kaan-yigit</a></li>
               <li><span className="k">Twitter</span><a>@kaantyigit</a></li>
             </ul>

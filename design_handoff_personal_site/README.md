@@ -62,10 +62,10 @@ The design is one long scrolling page, no navigation. All sections live inside a
   - Faded oversized numeral in the top right (`.doc4-card-num`).
   - Title (Fraunces), tag line (mono), 1–2 paragraphs of body, stat chips row, optional GitHub/PDF link.
 - On hover: card lifts (`transform: translateY(-2px)`), shadow deepens, numeral takes the card's accent color.
-- After the four cards, a single mono line: `More small experiments and course projects on github.com/kaanyigit-repo.`
+- After the four cards, a single mono line: `More small experiments and course projects on github.com/kaan-yigit.`
 - The four cards in order:
-  1. **ADS-B aircraft tracking** (UIUC senior project, 2025) — links `github.com/kaanyigit-repo/adsb-prediction`. Real repo.
-  2. **Beneath the Surface** (UIUC research, 2024) — multi-task computer vision. Links `github.com/kaanyigit-repo/beneath-the-surface`. Real repo.
+  1. **ADS-B aircraft tracking** (UIUC senior project, 2025) — links `github.com/kaan-yigit/adsb-prediction`. Real repo.
+  2. **Beneath the Surface** (UIUC research, 2024) — multi-task computer vision. Links `github.com/kaan-yigit/beneath-the-surface`. Real repo.
   3. **Tell IF Fake** (UIUC IR research, 2024, co-authored with Bartu Koksal) — links the whitepaper PDF (see `assets/tell-if-fake-whitepaper.pdf`).
   4. **Backend at Getir** (employment, 2023) — no repo link.
 
@@ -144,12 +144,12 @@ Trivial. One `useState` for the live clock (or use `setInterval` + force update)
 |---|---|---|---|
 | Photo | `photoUrl` prop / portrait `<img src>` | LinkedIn-hosted URL (will expire) | Owner to provide a self-hosted JPG/PNG. Place in `/public/portrait.jpg`. |
 | Email | every "Email" link, hello section | `kaantyigit@gmail.com` | Confirm; wire as `mailto:`. |
-| GitHub | every "GitHub" link | `github.com/kaanyigit-repo` | Confirm handle. |
+| GitHub | every "GitHub" link | `github.com/kaan-yigit` | Confirm handle. |
 | LinkedIn | every "LinkedIn" link | `in/kaan-yigit` | Confirm full URL. |
 | Twitter | hello section | `@kaantyigit` | Confirm or remove. |
 | Resume | landing quick-link | not yet wired | Owner to provide a hosted PDF; link to it. |
 | Reading list | landing quick-link | not yet wired | Decide: a real `/reading` page, an external link (Goodreads, Are.na), or remove the link. |
-| Project links | project cards | `<a>` tags with no href in cards 01, 02 | Wire to actual repo URLs (already known: `kaanyigit-repo/adsb-prediction`, `kaanyigit-repo/beneath-the-surface`). |
+| Project links | project cards | `<a>` tags with no href in cards 01, 02 | Wire to actual repo URLs (already known: `kaan-yigit/adsb-prediction`, `kaan-yigit/beneath-the-surface`). |
 | Whitepaper PDF | card 03 | `projects/tell-if-fake-whitepaper.pdf` (in this handoff bundle) | Drop into `/public/`, link via `/tell-if-fake-whitepaper.pdf`. |
 
 ## Assets included in this handoff

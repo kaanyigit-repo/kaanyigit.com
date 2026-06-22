@@ -9,14 +9,14 @@ type Props = {
 const ROLES = ["engineer", "analyst", "researcher", "tinkerer", "reader", "New Yorker"] as const;
 
 const EMAIL = "hi@kaanyigit.com";
-const GITHUB_URL = "https://github.com/kaanyigit-repo";
+const GITHUB_URL = "https://github.com/kaan-yigit";
 const LINKEDIN_URL = "https://www.linkedin.com/in/kaan-yigit";
 const TWITTER_URL = "https://twitter.com/kaantyigit";
 const RESUME_URL = "/resume";
 const RESUME_PDF_URL = "/resume.pdf";
 const READING_LIST_URL = "/reading";
-const ADSB_REPO_URL = "https://github.com/kaanyigit-repo/adsb-prediction";
-const BTS_REPO_URL = "https://github.com/kaanyigit-repo/beneath-the-surface";
+const ADSB_REPO_URL = "https://github.com/kaan-yigit/adsb-prediction";
+const BTS_REPO_URL = "https://github.com/kaan-yigit/beneath-the-surface";
 const WHITEPAPER_URL = "/tell-if-fake-whitepaper.pdf";
 
 function formatTime(date: Date): string {
@@ -302,7 +302,7 @@ export function DocumentSiteV4({ photoUrl = "/portrait.jpg" }: Props) {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                github.com/kaanyigit-repo/adsb-prediction <span className="ar">↗</span>
+                github.com/kaan-yigit/adsb-prediction <span className="ar">↗</span>
               </a>
             </article>
 
@@ -345,7 +345,7 @@ export function DocumentSiteV4({ photoUrl = "/portrait.jpg" }: Props) {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                github.com/kaanyigit-repo/beneath-the-surface <span className="ar">↗</span>
+                github.com/kaan-yigit/beneath-the-surface <span className="ar">↗</span>
               </a>
             </article>
 
@@ -393,7 +393,7 @@ export function DocumentSiteV4({ photoUrl = "/portrait.jpg" }: Props) {
           <p className="doc4-more">
             More small experiments and course projects on{" "}
             <a href={GITHUB_URL} target="_blank" rel="noopener noreferrer">
-              github.com/kaanyigit-repo
+              github.com/kaan-yigit
             </a>
             .
           </p>
@@ -571,7 +571,7 @@ export function DocumentSiteV4({ photoUrl = "/portrait.jpg" }: Props) {
               <li>
                 <span className="k">GitHub</span>
                 <a href={GITHUB_URL} target="_blank" rel="noopener noreferrer">
-                  kaanyigit-repo
+                  kaan-yigit
                 </a>
               </li>
               <li>
